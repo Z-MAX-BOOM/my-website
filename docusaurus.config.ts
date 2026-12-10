@@ -12,10 +12,12 @@ const config: Config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://Z-MAX-BOOM.github.io/',
+  // url: 'https://Z-MAX-BOOM.github.io/',
+  url: 'https://www.shaaaaark.cn/',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/my-website/',
+  // baseUrl: '/my-website/',
+  baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
@@ -88,8 +90,8 @@ const config: Config = {
         src: 'img/shaaaaark.svg',
       },
       items: [
-        {to: '/docs/intro', label: 'Docs', position: 'left'},
-        {to: '/blog', label: 'Blog', position: 'left'},
+        {to: '/docs/intro', label: '简介', position: 'left'},
+        {to: '/blog', label: '博客', position: 'left'},
         {
           href: 'https://github.com/Z-MAX-BOOM',
           label: 'GitHub',
