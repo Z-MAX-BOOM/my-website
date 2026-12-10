@@ -1,0 +1,8 @@
+{
+  "label": "wordpress",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "windows wsl2部署本地wordpress方案"
+  }
+}
