@@ -24,13 +24,13 @@ sidebar_position: 1
 
 在Windows功能中打开“适用与Linux的Windows子系统”
 
-<img src="website.assets/image-20230325152955187.png" style="zoom:43%;">
+<img src="website.assets/image-20230325152955187.png" style="zoom:43%;"/>
 
 - ##### 安装系统：Ubuntu18.04.5 LTS
 
 直接在微软商店里面搜索下载就行
 
-<img src="website.assets/image-20230325153725198.png" style="zoom:43%;">
+<img src="website.assets/image-20230325153725198.png" style="zoom:43%;"/>
 
 打开软件输入用户名和密码安装即可
 
@@ -48,7 +48,7 @@ sidebar_position: 1
 
    安装成功后会显示外网以及内网的访问ip地址和端口、并显示用户名和密码
 
-   <img src="website.assets/image-20230325192814057.png" style="zoom:43%;">
+   <img src="website.assets/image-20230325192814057.png" style="zoom:43%;"/>
 
 2. 在电脑中直接访问对应的地址并登录
    没有特殊需求，选择推荐的第一个安装LNMP，即nginx，mysql，php及依赖
