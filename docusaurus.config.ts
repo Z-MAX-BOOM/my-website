@@ -78,6 +78,20 @@ const config: Config = {
           'sha384-odtC+0UGzzFL/6PNoE8rX/SPcQDXBJ+uRepguP4QkPCm2LBxH3FA3y+fKSiJ+AmM',
       crossorigin: 'anonymous',
     },
+    // 新增 APlayer 样式
+    "https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.css"
+  ],
+
+// ==========【新增顶层 scripts】与 presets / stylesheets 平级 ==========
+  scripts: [
+    {
+      src: "https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.js",
+      defer: true,
+    },
+    // {
+    //   src: "https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js",
+    //   defer: true,
+    // }
   ],
 
   themeConfig: {
@@ -166,6 +180,7 @@ const config: Config = {
       darkTheme: prismThemes.dracula,
     },
   } satisfies Preset.ThemeConfig,
+
 };
 
 export default config;
