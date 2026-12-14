@@ -88,11 +88,16 @@ const config: Config = {
       src: "https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.js",
       defer: true,
     },
-    // {
-    //   src: "https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js",
-    //   defer: true,
-    // }
+    {
+      src: "/js/meting-config.js",
+      defer: true,
+    },
+    {
+      src: "https://cdn.jsdelivr.net/npm/meting@2/dist/Meting.min.js",
+      defer: true,
+    }
   ],
+
 
   themeConfig: {
     // Replace with your project's social card
